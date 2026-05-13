@@ -11,7 +11,7 @@ spring.datasource.password=SuperSecretPassword123
 jwt.secret=very-secret-jwt-key-123456789
 
 # Stripe
-stripe.secret.key=sk_test_51N7FakeStripeSecretKey
+stripe.secret.key=${STRIPE_SECRET_KEY}
 
 # Twilio
 twilio.auth.token=twilio_super_secret_token
